@@ -193,7 +193,7 @@ Contributions and suggestions are welcome.
 
 ## Author
 
-Created and maintained by **RiyadhAlruqi (Saudi-Root)**.
+Created and maintained by **S4udiHa4k3r**.
 GitHub: [@S4udiHa4k3r](https://github.com/S4udiHa4k3r)
 
 Part of a wider security toolkit that includes WebMap (a defense-focused map of
@@ -201,8 +201,7 @@ web vulnerabilities) and ClaudeX (a community skills pack for Claude).
 
 ## License
 
-Released under the [MIT License](LICENSE). Copyright (c) 2026 RiyadhAlruqi
-(Saudi-Root).
+Released under the [MIT License](LICENSE). Copyright (c) 2026 S4udiHa4k3r.
 
 ## Disclaimer
 
