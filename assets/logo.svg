@@ -1,0 +1,42 @@
+<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbbf24"/>
+      <stop offset="0.5" stop-color="#fb7185"/>
+      <stop offset="1" stop-color="#f43f5e"/>
+    </linearGradient>
+    <radialGradient id="bg" cx="0.5" cy="0.4" r="0.8">
+      <stop offset="0" stop-color="#1a1420"/>
+      <stop offset="1" stop-color="#0b0810"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="400" height="400" rx="88" fill="url(#bg)"/>
+
+  <!-- target rings -->
+  <g fill="none" stroke="url(#g)" opacity="0.28">
+    <circle cx="200" cy="205" r="138" stroke-width="3"/>
+    <circle cx="200" cy="205" r="104" stroke-width="3"/>
+  </g>
+  <g fill="none" stroke="url(#g)" opacity="0.5">
+    <circle cx="200" cy="205" r="70" stroke-width="4"/>
+  </g>
+
+  <!-- crosshair ticks -->
+  <g stroke="url(#g)" stroke-width="5" stroke-linecap="round" opacity="0.7">
+    <line x1="200" y1="40" x2="200" y2="74"/>
+    <line x1="200" y1="336" x2="200" y2="370"/>
+    <line x1="40" y1="205" x2="74" y2="205"/>
+    <line x1="326" y1="205" x2="360" y2="205"/>
+  </g>
+
+  <!-- capture-the-flag mark at the bullseye -->
+  <g>
+    <!-- pole -->
+    <rect x="183" y="150" width="8" height="120" rx="4" fill="#f8fafc"/>
+    <!-- flag -->
+    <path d="M191 156 L250 174 L224 192 L250 210 L191 210 Z" fill="url(#g)"/>
+    <!-- base -->
+    <ellipse cx="187" cy="272" rx="26" ry="7" fill="url(#g)" opacity="0.55"/>
+  </g>
+</svg>
