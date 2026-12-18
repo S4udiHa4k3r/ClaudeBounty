@@ -194,7 +194,7 @@ Contributions and suggestions are welcome.
 ## Author
 
 Created and maintained by **S4udiHa4k3r**.
-GitHub: [@S4udiHa4k3r](https://github.com/S4udiHa4k3r)
+GitHub: [@S4udiHa4k3r](https://github.com/S4udiHa4k3r) - Website: [1337te4m.online](https://1337te4m.online)
 
 Part of a wider security toolkit that includes WebMap (a defense-focused map of
 web vulnerabilities) and ClaudeX (a community skills pack for Claude).
