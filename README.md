@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="ClaudeBounty" width="100%">
+  <img src="assets/banner.png" alt="ClaudeBounty" width="100%">
 </p>
 
 <h1 align="center">ClaudeBounty</h1>
